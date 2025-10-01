@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1{
+    background-color: #081b31;
+    color: #fff;
+    line-height: 5rem;
+    height: 5rem;
+}
+.choice:hover{
+    opacity: 0.5;
+    cursor: pointer;
+    background-color: black;
+}
+.choice{
+    height: 160px;
+    width: 160px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+    margin-top: 5rem;
+}
+
+.score-board{
+    display: flex;
+    gap: 3rem;
+    font-size: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+#user-s, #comp-s{
+    font-size: 4rem;
+    color: #fff;
+}
+.msg-con{
+    margin-top: 5rem;
+}
+#msg{
+    background-color: #081b31;
+    color: #fff;
+    
+    font-size: 2rem;
+    display: inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: url("Images/bg.jpg") no-repeat center center/cover;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Blur overlay */
+body::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(10px);     /* Blur effect */
+  -webkit-backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.3);     /* halki si dark overlay */
+  z-index: -1; /* Content upar rahega */
+}
+
+/*  Mobile Responsive */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 1.5rem;
+    line-height: 3rem;
+    height: 3rem;
+  }
+
+  .choice {
+    height: 100px;
+    width: 100px;
+  }
+
+  img {
+    height: 90px;
+    width: 90px;
+  }
+
+  .choices {
+    gap: 1.5rem;
+    margin-top: 2rem;
+    flex-direction: row; /*  hamesha horizontal */
+  }
+
+  .score-board {
+    gap: 1rem;
+    font-size: 1.5rem;
+    flex-direction: row; /* horizontal hi rahe */
+  }
+
+  #user-s, #comp-s {
+    font-size: 2.5rem;
+  }
+
+  #msg {
+    font-size: 1.2rem;
+    padding: 0.5rem;
+  }
+}
